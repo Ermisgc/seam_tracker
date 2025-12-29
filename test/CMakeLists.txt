@@ -1,11 +1,11 @@
 add_executable(00_yolo_inference_for_test_img 00_yolo_inference_for_test_img.cpp)
-target_link_libraries(00_yolo_inference_for_test_img SeamTracker ${ALL_LIBS})
+target_link_libraries(00_yolo_inference_for_test_img stker ${ALL_LIBS})
 
 add_executable(01_generate_pointcloud 01_generate_pointcloud.cpp)
-target_link_libraries(01_generate_pointcloud SeamTracker ${ALL_LIBS})
+target_link_libraries(01_generate_pointcloud stker ${ALL_LIBS})
 
 add_executable(02_extract_seam_weld_from_pc 02_extract_seam_weld_from_pc.cpp)
-target_link_libraries(02_extract_seam_weld_from_pc SeamTracker ${ALL_LIBS})
+target_link_libraries(02_extract_seam_weld_from_pc stker ${ALL_LIBS})
 
 add_executable(03_extract_seam_weld_from_depth 03_extract_seam_weld_from_depth.cpp)
-target_link_libraries(03_extract_seam_weld_from_depth SeamTracker ${ALL_LIBS})
+target_link_libraries(03_extract_seam_weld_from_depth stker ${ALL_LIBS})
