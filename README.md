@@ -29,6 +29,7 @@ Seam Tracker 是一个基于点云和深度图像的焊缝检测与跟踪系统�
 - CUDA Toolkit 12.4
 - NVIDIA TensorRT
 - CMake 3.10+
+- realSense2 相机 SDK (编译时参数增加`-DBUILD_WITH_STATIC_CRT=OFF`)
 
 ## 项目结构
 ```
